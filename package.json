@@ -1,0 +1,28 @@
+{
+  "name": "ondl-coverage-service",
+  "version": "1.0.0",
+  "description": "ONDL Coverage Service — D3 schema + D4 three-leg serviceability check",
+  "main": "dist/index.js",
+  "scripts": {
+    "build":     "tsc",
+    "start":     "node dist/index.js",
+    "dev":       "ts-node-dev --respawn --transpile-only src/index.ts",
+    "migrate":   "ts-node src/db/migrate.ts",
+    "seed":      "ts-node src/db/seed.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fastify/sensible": "^5.5.0",
+    "dotenv":            "^16.4.5",
+    "fastify":           "^4.26.2",
+    "pg":                "^8.11.3",
+    "pino":              "^8.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "@types/pg":   "^8.11.3",
+    "pino-pretty": "^11.0.0",
+    "ts-node-dev": "^2.0.0",
+    "typescript":  "^5.4.3"
+  }
+}
